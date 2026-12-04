@@ -470,9 +470,16 @@ canvas {
     border-radius: .375rem !important;
     direction: rtl !important;
     text-align: right !important;
-    white-space: pre-wrap !important;
+    /* white-space: pre-wrap !important;
     overflow-wrap: anywhere !important;
-    word-break: break-word !important;
+    word-break: break-word !important; */
+}
+
+
+.pdf-mode .pdf-field,
+.pdf-mode .pdf-field * {
+    font-feature-settings: normal !important;
+    -webkit-font-feature-settings: normal !important;
 }
 
 .pdf-mode .family-table .pdf-field {
