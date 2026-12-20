@@ -259,7 +259,7 @@ function buildTelegramTextMessage(data) {
     const registerDate = typeof getTodayJalali === "function" ? getTodayJalali() : "";
     const familyMembersText = formatFamilyMembers(data.familyMembers);
 
-    return `📋 فرم توافق‌نامه درمانی جدید
+    return `📋 فرم پذیرش و توافق نامه درمانی
 
 📅 تاریخ ثبت: ${registerDate}
 📅 تاریخ مراجعه: ${data.visitDate}

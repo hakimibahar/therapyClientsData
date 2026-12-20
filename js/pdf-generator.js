@@ -66,7 +66,7 @@ async function generatePDF() {
 
     const opt = {
         margin: [0.1, 0.1, 0.1, 0.1],
-        caption: "فرم توافق نامه درمانی" + "_" + fullName  + "_" + date,
+        caption: "فرم پذیرش و توافق نامه درمانی" + "_" + fullName  + "_" + date,
         filename: "form-" + date + ".pdf",
         image: {
             type: "jpeg",
